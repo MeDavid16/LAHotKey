@@ -40,8 +40,9 @@ python build_msix.py --name "<Name>" --publisher "<Publisher>" --publisher-displ
 
 ## Step 4 – Privacy policy (done)
 
-Hosted on GitHub Pages from the `docs/` folder of github.com/MeDavid16/LAHotKey:
-<https://medavid16.github.io/LAHotKey/privacy.html>
+Published on GitHub: <https://github.com/MeDavid16/LAHotKey/blob/main/PRIVACY.md>
+
+(Optional: to also get the nicer page in `docs/`, turn on GitHub Pages in the repo's Settings → Pages → Deploy from branch → `main` / `docs`. It then appears at https://medavid16.github.io/LAHotKey/privacy.html.)
 
 ## Step 5 – Start a submission
 
@@ -54,8 +55,8 @@ In the app's page, click **Start submission** and fill in each section.
 
 ### Properties
 - **Category:** Utilities & tools
-- **Privacy policy URL:** https://medavid16.github.io/LAHotKey/privacy.html
-- **Website:** https://medavid16.github.io/LAHotKey/
+- **Privacy policy URL:** https://github.com/MeDavid16/LAHotKey/blob/main/PRIVACY.md
+- **Website:** https://github.com/MeDavid16/LAHotKey
 - **Support contact:** medavid16@hotmail.com
 - **Product declarations:** leave the defaults; nothing else applies
 - **System requirements:** Keyboard → *Required*

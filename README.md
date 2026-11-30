@@ -4,7 +4,7 @@
 
 LAHotkey types your passwords for you. Save a login to a hotkey such as F12, click into any login box, and press the key: LAHotkey types it instantly, in any app. Passwords are encrypted on your own computer and never leave it.
 
-Made by David Wu, M.D. · [Donate to author](https://paypal.me/medavid16) · [Privacy policy](https://medavid16.github.io/LAHotKey/privacy.html)
+Made by David Wu, M.D. · [Donate to author](https://paypal.me/medavid16) · [Privacy policy](PRIVACY.md)
 
 ## Features
 
