@@ -1,0 +1,2 @@
+# LAHotKey
+Password manager
